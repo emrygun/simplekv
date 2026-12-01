@@ -1,0 +1,17 @@
+### CMake ###
+build/
+build-*/
+cmake-build-*/
+CMakeUserPresets.json
+
+### IDE ###
+.idea/
+.vscode/
+.cache/
+compile_commands.json
+
+### macOS ###
+.DS_Store
+
+### Playground ###
+playground-db/
